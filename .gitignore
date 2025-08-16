@@ -1,0 +1,7 @@
+node_modules
+__blobstorage__
+__queuestorage__
+__*
+AzuriteConfig
+package-lock.json
+
